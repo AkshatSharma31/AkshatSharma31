@@ -26,15 +26,13 @@
 ```bash
 root@Akshat:~$ cat signal.txt
 
-> "Synthesis is the hardware. Theory is the software. I build the bridge."
+> "Information organizes matter. I build the mathematics that explains why."
 
-[STATUS]: Undergraduate Researcher @ IISER Kolkata
-[DIRECTIVE]: Operating at the intersection of quantum topology, statistical mechanics, and pathway-driven assembly.
+[STATUS]: BS–MS Researcher @ IISER Kolkata
+[DIRECTIVE]: Investigating information, organization, and complexity across chemistry, statistical physics, and computation.
 
-[LOG]: I combine the "dirty hands" of inorganic synthesis with the precise logic of computational and theoretical chemistry to decode
-       complex materials.
+[LOG]: I integrate experimental chemistry, computational modeling, and mathematical theory to uncover general principles governing molecular complexity, self-assembly, and statistical organization.
 
-root@Akshat:~$ ./display_arsenal.sh --all
 
 =====================================================================================================================
                                                   >> THE ARSENAL <<
