@@ -31,15 +31,14 @@ root@Akshat:~$ cat signal.txt
 [STATUS]: BS–MS Researcher @ IISER Kolkata
 [DIRECTIVE]: Investigating information, organization, and complexity across chemistry, statistical physics, and computation.
 
-[LOG]: I integrate experimental chemistry, computational modeling, and mathematical theory to uncover
-general principles governing molecular complexity, self-assembly, and statistical organization.
+[LOG]: I integrate experimental chemistry, computational modeling, and mathematical theory to uncover general principles
+governing molecular complexity, self-assembly, and statistical organization.
 
 
 =====================================================================================================================
                                                   >> THE ARSENAL <<
 =====================================================================================================================
 
-```bash
 root@Akshat:~$ ./display_arsenal.sh --all
 
 [+] THEORY & MATHEMATICS
