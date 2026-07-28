@@ -32,7 +32,7 @@ root@Akshat:~$ cat signal.txt
 [DIRECTIVE]: Investigating information, organization, and complexity across chemistry, statistical physics, and computation.
 
 [LOG]: I integrate experimental chemistry, computational modeling, and mathematical theory to uncover general principles
-governing molecular complexity, self-assembly, and statistical organization.
+       governing molecular complexity, self-assembly, and statistical organization.
 
 
 =====================================================================================================================
