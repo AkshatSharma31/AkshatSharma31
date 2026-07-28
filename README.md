@@ -31,28 +31,34 @@ root@Akshat:~$ cat signal.txt
 [STATUS]: BS–MS Researcher @ IISER Kolkata
 [DIRECTIVE]: Investigating information, organization, and complexity across chemistry, statistical physics, and computation.
 
-[LOG]: I integrate experimental chemistry, computational modeling, and mathematical theory to uncover general principles governing molecular complexity, self-assembly, and statistical organization.
+[LOG]: I integrate experimental chemistry, computational modeling, and mathematical theory to uncover
+general principles governing molecular complexity, self-assembly, and statistical organization.
 
 
 =====================================================================================================================
                                                   >> THE ARSENAL <<
 =====================================================================================================================
 
-[+] SOFTWARE: QUANTUM TOPOLOGY & THEORY
-    ├── Topological Quantum Chemistry : Multiwfn (QTAIM, mapping Laplacian (∇²ρ) and 2D ring ellipticity (ε)).
-    ├── Electronic Structure          : ORCA/xTB (Geometry optimization, Gibbs free energy, electron density).
-    └── Statistical Modeling          : Probability models, threshold validation, survival analysis.
+```bash
+root@Akshat:~$ ./display_arsenal.sh --all
 
-[+] HARDWARE: ADVANCED SYNTHESIS & VALIDATION 
-    ├── Giant Cluster Assembly        : {Mo132} Keplerates & {Mo154} Blue Rings. 
-    ├── Crystallography               : Olex2, CrysAlisPro (Structure refinement). 
-    └── Ligand Design                 : N-heterocyclic carbenes (NHC).
+[+] THEORY & MATHEMATICS
+├── Statistical Mechanics
+├── Information Theory
+├── Variational Methods
+└── Electron-Density Topology (QTAIM)
 
-[+] FIRMWARE: CONTROL, AUTOMATION & LOGIC 
-    ├── Data Science Stack            : Python (NumPy, SciPy, Matplotlib/Seaborn). 
-    ├── Systems Logic                 : C (Pointers, Memory allocation, Trees). 
-    ├── Environment                   : Linux HPC, Bash scripting. 
-    └── Compilation                   : LaTeX (Mathematical typesetting).
+[+] COMPUTATION
+├── Electronic Structure : ORCA, xTB
+├── Topological Analysis : Multiwfn
+├── Scientific Computing : Python, C, Linux
+└── Data Analysis & Numerical Methods
+
+[+] EXPERIMENTAL SYSTEMS
+├── Polyoxometalates & Soft-Oxometalates
+├── Crystallization & Molecular Self-Assembly
+├── Electronic & Structural Characterization
+└── Synthetic Inorganic Chemistry
 
 root@Akshat:~$ ./check_active_ops.sh
 
