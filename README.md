@@ -62,9 +62,9 @@ root@Akshat:~$ ./display_arsenal.sh --all
 root@Akshat:~$ ./check_active_ops.sh
 
 [1] PROCESS RUNNING...
-    [PID 31415] [ACTIVE RESEARCH] Quantifying the physical complexity of chemical architectures through electron-density topology
-                -> Preprint Server : ChemRxiv
-                -> Access Link     : https://doi.org/10.26434/chemrxiv.15000864/v4
+    [PID 31415] [PUBLISHED] Quantifying the physical complexity of chemical architectures through electron-density topology
+                ->  Journal        : Journal of Molecular Modeling 
+                -> Access Link     : https://doi.org/10.1007/s00894-026-07017-7
 [2] PROCESS RUNNING...
     [PID 31420] [ACTIVE RESEARCH] A Unified Discrete and Continuous Theory of Core--Halo Complexity Maximizers.
                 -> Preprint Server : arXiv
