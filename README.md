@@ -46,7 +46,7 @@
 </div>
 
 <div align="center">
-  <img src="assets/publications.svg?v=6" alt="Publications" width="100%" />
+  <img src="assets/publications.svg?v=10" alt="Publications" width="100%" />
 </div>
 
 <br>
