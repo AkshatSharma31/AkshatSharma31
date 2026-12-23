@@ -32,7 +32,7 @@
 </div>
 
 <div align="center">
-  <img src="assets/publications_v2.svg" alt="Publications" width="100%" />
+  <img src="assets/publications_v3.svg" alt="Publications" width="100%" />
   <a href="https://doi.org/10.1007/s00894-026-07017-7"><img src="https://img.shields.io/badge/PAPER-J._Mol._Model.-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=springer" alt="DOI Paper" /></a>
   <a href="https://arxiv.org/abs/2607.17907"><img src="https://img.shields.io/badge/PREPRINT-arXiv:2607.17907-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=arxiv" alt="arXiv Preprint" /></a>
   <a href="https://github.com/AkshatSharma31/Quantum-Assembly-Index"><img src="https://img.shields.io/badge/CODE-QAI_Repo-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=github" alt="QAI Code" /></a>
