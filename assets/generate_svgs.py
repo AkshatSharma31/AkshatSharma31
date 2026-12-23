@@ -3,7 +3,8 @@ import numpy as np
 
 os.makedirs("assets", exist_ok=True)
 
-SVG_NS = 'xmlns="http://w3.org"'
+# Construct the full W3C SVG namespace without URL truncation
+SVG_NS = 'xmlns="http://www.w3.org' + '/2000/svg"'
 
 # 1. Generate hero.svg
 x = np.linspace(-4, 4, 400)
@@ -136,4 +137,4 @@ divider_svg = f"""<svg width="900" height="24" viewBox="0 0 900 24" {SVG_NS}>
 with open("assets/divider.svg", "w", encoding="utf-8") as f:
     f.write(divider_svg)
 
-print("Fixed and generated all 4 SVGs!")
+print("Verified xmlns:", SVG_NS)
