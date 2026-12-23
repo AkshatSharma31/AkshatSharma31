@@ -28,7 +28,7 @@
 <br>
 
 <div align="center">
-  <img src="assets/trajectory.svg" alt="Research Trajectory" width="100%" />
+  <img src="assets/assets/trajectory.svg" alt="Research Trajectory" width="100%" />
 </div>
 
 <br>
@@ -42,7 +42,7 @@
 | **Active** | *Manuscript in Prep* | **Thermodynamic Variance Extrema & Core–Halo Complexity in Confined Polyelectrolytes** — Linking the Manning condensation threshold ($\xi = 1$) to variational complexity extrema and DNA MD. | — |
 
 <div align="center">
-  <img src="assets/divider.svg" alt="Divider" width="100%" />
+  <img src="assets/assets/divider.svg" alt="Divider" width="100%" />
 </div>
 
 ## `02` · Computational & Theoretical Modules
@@ -57,7 +57,7 @@
   Conformational trajectory analysis of lysozyme mapping Rényi-entropy descriptors onto a probability simplex.
 
 <div align="center">
-  <img src="assets/divider.svg" alt="Divider" width="100%" />
+  <img src="assets/assets/divider.svg" alt="Divider" width="100%" />
 </div>
 
 ## `03` · Interactive Thought Experiments
@@ -75,7 +75,7 @@ Both complete order (zero entropy) and complete randomness (maximum entropy) hav
 </details>
 
 <div align="center">
-  <img src="assets/divider.svg" alt="Divider" width="100%" />
+  <img src="assets/assets/divider.svg" alt="Divider" width="100%" />
 </div>
 
 ## `04` · Technical Arsenal
