@@ -51,7 +51,7 @@ pub_svg = "\n".join([
     # Entry 3
     '<rect x="30" y="188" width="95" height="22" rx="4" fill="#3B0910" stroke="#F59E0B" stroke-width="1"/>',
     '<text x="77" y="203" fill="#FDE68A" font-family="monospace" font-size="10.5" font-weight="bold" text-anchor="middle">UNDER PREP</text>',
-    '<text x="140" y="203" fill="#FCD34D" font-family="sans-serif" font-weight="700" font-size="13.5">demonstrate that the classical Manning condensation limit (ξ = 1),traditionally derived via equilibrium energy minimization emerges exactly from the information-theoretic complexity.</text>',
+    '<text x="140" y="203" fill="#FCD34D" font-family="sans-serif" font-weight="700" font-size="13.5">An Information-Theoretic Perspective on Manning Condensation</text>',
     '<text x="140" y="222" fill="#F59E0B" font-family="sans-serif" font-size="12">Analysed the global variance maximum in the single-counterion (M = 1) regime.</text>',
 
     '<line x1="30" y1="238" x2="870" y2="238" stroke="#5C101B" stroke-width="1" stroke-dasharray="3,3"/>',

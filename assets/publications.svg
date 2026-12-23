@@ -15,12 +15,7 @@
 <text x="140" y="158" fill="#F59E0B" font-family="sans-serif" font-size="12">Akshat Sharma &#183; arXiv:2607.17907 (2026) &#183; Presented at CMMSSP 2026</text>
 <line x1="30" y1="174" x2="870" y2="174" stroke="#5C101B" stroke-width="1" stroke-dasharray="3,3"/>
 <rect x="30" y="188" width="95" height="22" rx="4" fill="#3B0910" stroke="#F59E0B" stroke-width="1"/>
-<text x="77" y="203" fill="#FDE68A" font-family="monospace" font-size="10.5" font-weight="bold" text-anchor="middle">ACTIVE MD</text>
-<text x="140" y="203" fill="#FCD34D" font-family="sans-serif" font-weight="700" font-size="13.5">Molecular Dynamics &amp; Information-Theoretic Investigation of Manning Condensation on DNA</text>
-<text x="140" y="222" fill="#F59E0B" font-family="sans-serif" font-size="12">Explicit SPC/E GROMACS (NaCl / MgCl2) &#183; Vectorized MDAnalysis Curvilinear Cylindrical Profiles</text>
+<text x="77" y="203" fill="#FDE68A" font-family="monospace" font-size="10.5" font-weight="bold" text-anchor="middle">UNDER PREP</text>
+<text x="140" y="203" fill="#FCD34D" font-family="sans-serif" font-weight="700" font-size="13.5">An Information-Theoretic Perspective on Manning Condensation</text>
+<text x="140" y="222" fill="#F59E0B" font-family="sans-serif" font-size="12">Analysed the global variance maximum in the single-counterion (M = 1) regime.</text>
 <line x1="30" y1="238" x2="870" y2="238" stroke="#5C101B" stroke-width="1" stroke-dasharray="3,3"/>
-<rect x="30" y="252" width="95" height="22" rx="4" fill="#3B0910" stroke="#F59E0B" stroke-width="1"/>
-<text x="77" y="267" fill="#FDE68A" font-family="monospace" font-size="10.5" font-weight="bold" text-anchor="middle">SYNTHESIS</text>
-<text x="140" y="267" fill="#FCD34D" font-family="sans-serif" font-weight="700" font-size="13.5">Polyoxometalate Self-Assembly, NHC Porous Organic Polymers &amp; Photocatalysis</text>
-<text x="140" y="286" fill="#F59E0B" font-family="sans-serif" font-size="12">Mo132 / Mo154 / Mo176 Rings &#183; Air-Sensitive Schlenk Synthesis &#183; SAXS, DLS &amp; Polarimetry</text>
-</svg>
