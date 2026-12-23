@@ -46,7 +46,7 @@
 </div>
 
 <div align="center">
-  <img src="assets/publications.svg?v=5" alt="Publications" width="100%" />
+  <img src="assets/publications.svg?v=6" alt="Publications" width="100%" />
   <a href="https://doi.org/10.1007/s00894-026-07017-7">
     <img src="https://img.shields.io/badge/01_PUBLISHED-J._Mol._Model._(2026)-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=springer" alt="DOI Paper" />
   </a>
@@ -60,6 +60,7 @@
     <img src="https://img.shields.io/badge/04_ARCHIVE-Full_Research_List-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=googlechrome" alt="Full Publications" />
   </a>
 </div>
+<br>
 
 <div align="center">
   <img src="assets/divider.svg?v=2" alt="Divider" width="100%" />
