@@ -16,7 +16,7 @@
 </div>
 
 <div align="center">
-  <img src="assets/status.svg?v=3" alt="System Telemetry" width="100%" />
+  <img src="assets/status_v2.svg" alt="System Telemetry" width="100%" />
 </div>
 
 <div align="center">
