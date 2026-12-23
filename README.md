@@ -17,7 +17,7 @@
   <a href="https://github.com/AkshatSharma31/Curriculum-Vitae/blob/main/Akshat%20CV.pdf">
     <img src="https://img.shields.io/badge/CV-PDF-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=adobeacrobatreader" alt="CV PDF" />
   </a>
-  <a href="https://https://linkedin.com/in/akshat-sharma31/">
+  <a href="https://www.linkedin.com/in/akshat-sharma31/">
     <img src="https://img.shields.io/badge/LINKEDIN-Connect-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=linkedin" alt="LinkedIn" />
   </a>
   <a href="mailto:as23ms078@iiserkol.ac.in">
@@ -30,7 +30,7 @@
 </div>
 
 <div align="center">
-  <img src="assets/status.svg?v=2" alt="System Telemetry" width="100%" />
+  <img src="assets/status.svg?v=3" alt="System Telemetry" width="100%" />
 </div>
 
 <div align="center">
@@ -46,10 +46,7 @@
 </div>
 
 <div align="center">
-  <img src="assets/publications.svg?v=1" alt="Publications" width="100%" />
-</div>
-
-<div align="center">
+  <img src="assets/publications.svg?v=4" alt="Publications" width="100%" /><br>
   <a href="https://doi.org/10.1007/s00894-026-07017-7">
     <img src="https://img.shields.io/badge/01_PUBLISHED-J._Mol._Model._(2026)-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=springer" alt="DOI Paper" />
   </a>
