@@ -2,27 +2,13 @@
   <img src="assets/hero.svg?v=2" alt="Akshat Sharma" width="100%" />
 </div>
 
-<br>
-
 <div align="center">
-  <a href="https://akshatsharma31.github.io/">
-    <img src="https://img.shields.io/badge/WEBSITE-akshatsharma31.github.io-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=googlechrome" alt="Website" />
-  </a>
-  <a href="https://https://scholar.google.com/citations?user=D2c7uYUAAAAJ&hl=en">
-    <img src="https://img.shields.io/badge/GOOGLE_SCHOLAR-Publications-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=googlescholar" alt="Google Scholar" />
-  </a>
-  <a href="https://orcid.org/0009-0000-8474-5816">
-    <img src="https://img.shields.io/badge/ORCID-0009--0000--8474--5816-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=orcid" alt="ORCID" />
-  </a>
-  <a href="https://github.com/AkshatSharma31/Curriculum-Vitae/blob/main/Akshat%20CV.pdf">
-    <img src="https://img.shields.io/badge/CV-PDF-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=adobeacrobatreader" alt="CV PDF" />
-  </a>
-  <a href="https://www.linkedin.com/in/akshat-sharma31/">
-    <img src="https://img.shields.io/badge/LINKEDIN-Connect-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=linkedin" alt="LinkedIn" />
-  </a>
-  <a href="mailto:as23ms078@iiserkol.ac.in">
-    <img src="https://img.shields.io/badge/EMAIL-as23ms078%40iiserkol.ac.in-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=gmail" alt="Email" />
-  </a>
+  <a href="https://akshatsharma31.github.io/"><img src="https://img.shields.io/badge/WEBSITE-akshatsharma31.github.io-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=googlechrome" alt="Website" /></a>
+  <a href="https://scholar.google.com/citations?user=D2c7uYUAAAAJ&hl=en"><img src="https://img.shields.io/badge/GOOGLE_SCHOLAR-Publications-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=googlescholar" alt="Google Scholar" /></a>
+  <a href="https://orcid.org/0009-0000-8474-5816"><img src="https://img.shields.io/badge/ORCID-0009--0000--8474--5816-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=orcid" alt="ORCID" /></a>
+  <a href="https://github.com/AkshatSharma31/Curriculum-Vitae/blob/main/Akshat%20CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=adobeacrobatreader" alt="CV PDF" /></a>
+  <a href="https://www.linkedin.com/in/akshat-sharma31/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=linkedin" alt="LinkedIn" /></a>
+  <a href="mailto:as23ms078@iiserkol.ac.in"><img src="https://img.shields.io/badge/EMAIL-as23ms078%40iiserkol.ac.in-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=gmail" alt="Email" /></a>
 </div>
 
 <div align="center">
@@ -46,19 +32,11 @@
 </div>
 
 <div align="center">
-  <img src="assets/publications.svg?v=12" alt="Publications" width="100%" />
-  <a href="https://doi.org/10.1007/s00894-026-07017-7">
-    <img src="https://img.shields.io/badge/PAPER-J._Mol._Model.-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=springer" alt="DOI Paper" />
-  </a>
-  <a href="https://arxiv.org/abs/2607.17907">
-    <img src="https://img.shields.io/badge/PREPRINT-arXiv:2607.17907-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=arxiv" alt="arXiv Preprint" />
-  </a>
-  <a href="https://github.com/AkshatSharma31/Quantum-Assembly-Index">
-    <img src="https://img.shields.io/badge/CODE-QAI_Repo-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=github" alt="QAI Code" />
-  </a>
-  <a href="https://akshatsharma31.github.io/publications/">
-    <img src="https://img.shields.io/badge/ARCHIVE-All_Papers-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=googlechrome" alt="Full Publications" />
-  </a>
+  <img src="assets/publications.svg?v=20" alt="Publications" width="100%" />
+  <a href="https://doi.org/10.1007/s00894-026-07017-7"><img src="https://img.shields.io/badge/PAPER-J._Mol._Model.-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=springer" alt="DOI Paper" /></a>
+  <a href="https://arxiv.org/abs/2607.17907"><img src="https://img.shields.io/badge/PREPRINT-arXiv:2607.17907-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=arxiv" alt="arXiv Preprint" /></a>
+  <a href="https://github.com/AkshatSharma31/Quantum-Assembly-Index"><img src="https://img.shields.io/badge/CODE-QAI_Repo-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=github" alt="QAI Code" /></a>
+  <a href="https://akshatsharma31.github.io/publications/"><img src="https://img.shields.io/badge/ARCHIVE-All_Papers-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=googlechrome" alt="Full Publications" /></a>
 </div>
 
 <div align="center">
