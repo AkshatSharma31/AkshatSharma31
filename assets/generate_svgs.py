@@ -82,31 +82,40 @@ hero_svg = "\n".join([
 
 # 2. status.svg
 status_svg = "\n".join([
-    open_svg(165),
+    open_svg(185),
     defs,
-    '<rect width="900" height="165" rx="14" fill="url(#glassRedBg)" stroke="#D97706" stroke-width="1.5"/>',
-    '<rect width="900" height="165" rx="14" fill="url(#topGloss)"/>',
+    '<rect width="900" height="185" rx="14" fill="url(#glassRedBg)" stroke="#D97706" stroke-width="1.5"/>',
+    '<rect width="900" height="185" rx="14" fill="url(#topGloss)"/>',
     '<text x="30" y="32" fill="#FBBF24" font-family="monospace" font-size="12" font-weight="bold" letter-spacing="1">&#9679; SYSTEM TELEMETRY // RESEARCH PROFILE</text>',
     '<line x1="30" y1="44" x2="870" y2="44" stroke="#92400E" stroke-width="1"/>',
+
+    # Column 1
     '<text x="30" y="70" fill="#D97706" font-family="monospace" font-size="11">AFFILIATION</text>',
     '<text x="30" y="90" fill="#FCD34D" font-family="sans-serif" font-weight="600" font-size="14">IISER Kolkata (BS-MS \'28)</text>',
     '<text x="30" y="108" fill="#F59E0B" font-family="sans-serif" font-size="12">Major: Chemistry | Minor: Comp. &amp; Data Sci.</text>',
     '<text x="30" y="136" fill="#FBBF24" font-family="monospace" font-size="11.5">&#9733; Reliance Foundation Scholar</text>',
-    '<line x1="315" y1="58" x2="315" y2="145" stroke="#92400E" stroke-width="1"/>',
-    '<text x="335" y="70" fill="#D97706" font-family="monospace" font-size="11">PRIMARY DOMAINS</text>',
-    '<text x="335" y="90" fill="#FCD34D" font-family="sans-serif" font-weight="600" font-size="14">Computational & Experimental Physical Chemistry</text>',
-    '<text x="335" y="110" fill="#FDE68A" font-family="sans-serif" font-size="12">&#8226; Variational Information Theory (Core-Halo Theory)</text>',
-    '<text x="335" y="128" fill="#FDE68A" font-family="sans-serif" font-size="12">&#8226; Polyelectrolyte and Protein MD &amp; Analytical Manning Condensation</text>',
-    '<text x="335" y="146" fill="#FDE68A" font-family="sans-serif" font-size="12">&#8226; QTAIM Electron-Density Topology (Quantum Assembly Index)</text>',
-    '<text x="335" y="164" fill="#FDE68A" font-family="sans-serif" font-size="12">&#8226; DFT and xTB Calculations (Zintl Clusters analysis)</text>',
-    '<line x1="635" y1="58" x2="635" y2="145" stroke="#92400E" stroke-width="1"/>',
-    '<text x="655" y="70" fill="#D97706" font-family="monospace" font-size="11">CURRENT DIRECTIVE</text>',
-    '<text x="655" y="90" fill="#FCD34D" font-family="sans-serif" font-weight="600" font-size="14">Open to Research Collaborations</text>',
-    '<text x="655" y="110" fill="#FDE68A" font-family="sans-serif" font-size="12">&#8226; Summer 2027 Exchange (Solvation / StatMech)</text>',
-    '<text x="655" y="128" fill="#FDE68A" font-family="sans-serif" font-size="12">&#8226; Fall 2028 PhD Track (Complex Systems)</text>',
-    '<text x="655" y="146" fill="#F59E0B" font-family="monospace" font-size="11">as23ms078@iiserkol.ac.in</text>',
+
+    '<line x1="295" y1="58" x2="295" y2="168" stroke="#92400E" stroke-width="1"/>',
+
+    # Column 2
+    '<text x="312" y="70" fill="#D97706" font-family="monospace" font-size="11">PRIMARY DOMAINS</text>',
+    '<text x="312" y="90" fill="#FCD34D" font-family="sans-serif" font-weight="600" font-size="13.5">Computational &amp; Experimental Physical Chem.</text>',
+    '<text x="312" y="110" fill="#FDE68A" font-family="sans-serif" font-size="11.5">&#8226; Variational Information Theory (Core-Halo)</text>',
+    '<text x="312" y="128" fill="#FDE68A" font-family="sans-serif" font-size="11.5">&#8226; Polyelectrolyte/Protein MD &amp; Manning Theory</text>',
+    '<text x="312" y="146" fill="#FDE68A" font-family="sans-serif" font-size="11.5">&#8226; QTAIM Electron-Density Topology (QAI)</text>',
+    '<text x="312" y="164" fill="#FDE68A" font-family="sans-serif" font-size="11.5">&#8226; DFT &amp; xTB Electronic Structure (Zintl Clusters)</text>',
+
+    '<line x1="650" y1="58" x2="650" y2="168" stroke="#92400E" stroke-width="1"/>',
+
+    # Column 3
+    '<text x="668" y="70" fill="#D97706" font-family="monospace" font-size="11">CURRENT DIRECTIVE</text>',
+    '<text x="668" y="90" fill="#FCD34D" font-family="sans-serif" font-weight="600" font-size="13.5">Open to Research Collaborations</text>',
+    '<text x="668" y="110" fill="#FDE68A" font-family="sans-serif" font-size="11.5">&#8226; Summer 2027 Exchange (Closed-Loop/Complex Sys.)</text>',
+    '<text x="668" y="128" fill="#FDE68A" font-family="sans-serif" font-size="11.5">&#8226; Fall 2028 PhD Track (Closed-Loop/Complex Sys.)</text>',
+    '<text x="668" y="152" fill="#F59E0B" font-family="monospace" font-size="11">as23ms078@iiserkol.ac.in</text>',
     "</svg>",
 ])
+
 
 # 3. trajectory.svg
 exp_nodes = [
