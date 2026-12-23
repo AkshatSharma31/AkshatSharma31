@@ -1,14 +1,8 @@
 <svg width="900" height="330" viewBox="0 0 900 330" xmlns="http://www.w3.org/2000/svg">
+<svg width="900" height="250" viewBox="0 0 900 250" xmlns="http://www.w3.org/2000/svg">
 <defs><linearGradient id="glassRedBg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#33080E"/><stop offset="50%" stop-color="#220408"/><stop offset="100%" stop-color="#140204"/></linearGradient><linearGradient id="topGloss" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.12"/><stop offset="35%" stop-color="#FFFFFF" stop-opacity="0.02"/><stop offset="100%" stop-color="#000000" stop-opacity="0.30"/></linearGradient></defs>
-<rect width="900" height="330" rx="14" fill="url(#glassRedBg)" stroke="#D97706" stroke-width="1.5"/>
-<rect width="900" height="330" rx="14" fill="url(#topGloss)"/>
-<text x="30" y="34" fill="#FBBF24" font-family="monospace" font-size="12.5" font-weight="bold" letter-spacing="1.2">&#9670; PUBLICATIONS, PREPRINTS &amp; ACTIVE MODULES</text>
-<line x1="30" y1="46" x2="870" y2="46" stroke="#92400E" stroke-width="1"/>
-<defs><linearGradient id="glassRedBg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#33080E"/><stop offset="50%" stop-color="#220408"/><stop offset="100%" stop-color="#140204"/></linearGradient><linearGradient id="topGloss" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.12"/><stop offset="35%" stop-color="#FFFFFF" stop-opacity="0.02"/><stop offset="100%" stop-color="#000000" stop-opacity="0.30"/></linearGradient></defs>
-<rect width="900" height="300" rx="14" fill="url(#glassRedBg)" stroke="#D97706" stroke-width="1.5"/>
-<rect width="900" height="300" rx="14" fill="url(#topGloss)"/>
-<text x="30" y="34" fill="#FBBF24" font-family="monospace" font-size="12.5" font-weight="bold" letter-spacing="1.2">&#9670; PUBLICATIONS, PREPRINTS &amp; ACTIVE MODULES</text>
-<line x1="30" y1="46" x2="870" y2="46" stroke="#92400E" stroke-width="1"/>
+<rect width="900" height="250" rx="14" fill="url(#glassRedBg)" stroke="#D97706" stroke-width="1.5"/>
+<rect width="900" height="250" rx="14" fill="url(#topGloss)"/>
 <rect x="30" y="60" width="95" height="22" rx="4" fill="#3B0910" stroke="#FBBF24" stroke-width="1"/>
 <text x="77" y="75" fill="#FCD34D" font-family="monospace" font-size="10.5" font-weight="bold" text-anchor="middle">PUBLISHED</text>
 <text x="140" y="75" fill="#FCD34D" font-family="sans-serif" font-weight="700" font-size="13.5">Quantifying the Physical Complexity of Chemical Architectures via Electron-Density Topology</text>
