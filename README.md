@@ -47,11 +47,6 @@
 
 <div align="center">
   <img src="assets/publications.svg?v=10" alt="Publications" width="100%" />
-</div>
-
-<br>
-
-<div align="center">
   <a href="https://doi.org/10.1007/s00894-026-07017-7">
     <img src="https://img.shields.io/badge/PAPER-J._Mol._Model.-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=springer" alt="DOI Paper" />
   </a>
