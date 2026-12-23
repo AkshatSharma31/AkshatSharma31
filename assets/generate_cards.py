@@ -55,7 +55,7 @@ pub_svg = "\n".join([
     '<text x="140" y="222" fill="#F59E0B" font-family="sans-serif" font-size="12">Analysed the global variance maximum in the single-counterion (M = 1) regime.</text>',
 
     '<line x1="30" y1="238" x2="870" y2="238" stroke="#5C101B" stroke-width="1" stroke-dasharray="3,3"/>',
-
+    "</svg>",
 ])
 
 # 2. arsenal.svg (4-Column Technical Arsenal Card)
