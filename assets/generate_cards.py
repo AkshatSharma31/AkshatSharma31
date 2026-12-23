@@ -26,9 +26,10 @@ defs = (
 # 1. publications.svg (Publications & Active Research Card)
 pub_svg = "\n".join([
     open_svg(330),
+    
     defs,
-    '<rect width="900" height="330" rx="14" fill="url(#glassRedBg)" stroke="#D97706" stroke-width="1.5"/>',
-    '<rect width="900" height="330" rx="14" fill="url(#topGloss)"/>',
+    '<rect width="900" height="300" rx="14" fill="url(#glassRedBg)" stroke="#D97706" stroke-width="1.5"/>',
+    '<rect width="900" height="300" rx="14" fill="url(#topGloss)"/>',
     '<text x="30" y="34" fill="#FBBF24" font-family="monospace" font-size="12.5" font-weight="bold" letter-spacing="1.2">&#9670; PUBLICATIONS, PREPRINTS &amp; ACTIVE MODULES</text>',
     '<line x1="30" y1="46" x2="870" y2="46" stroke="#92400E" stroke-width="1"/>',
 
