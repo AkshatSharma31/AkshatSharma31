@@ -158,16 +158,59 @@ for cx, title, sub, active in comp_nodes:
 traj_list.append("</svg>")
 trajectory_svg = "\n".join(traj_list)
 
-# 4. divider.svg
+# 4. divider.svg (Large 900x64 Divider with Center Arc Reactor)
+arc_defs = (
+    "<defs>"
+    '<radialGradient id="arcGlow" cx="50%" cy="50%" r="50%">'
+    '<stop offset="0%" stop-color="#FEF3C7" stop-opacity="0.95"/>'
+    '<stop offset="45%" stop-color="#FBBF24" stop-opacity="0.65"/>'
+    '<stop offset="75%" stop-color="#D97706" stop-opacity="0.20"/>'
+    '<stop offset="100%" stop-color="#140204" stop-opacity="0.0"/>'
+    "</radialGradient>"
+    '<linearGradient id="wingLeft" x1="0%" y1="50%" x2="100%" y2="50%">'
+    '<stop offset="0%" stop-color="#5C101B" stop-opacity="0.1"/>'
+    '<stop offset="60%" stop-color="#D97706" stop-opacity="0.8"/>'
+    '<stop offset="100%" stop-color="#FBBF24" stop-opacity="1.0"/>'
+    "</linearGradient>"
+    '<linearGradient id="wingRight" x1="0%" y1="50%" x2="100%" y2="50%">'
+    '<stop offset="0%" stop-color="#FBBF24" stop-opacity="1.0"/>'
+    '<stop offset="40%" stop-color="#D97706" stop-opacity="0.8"/>'
+    '<stop offset="100%" stop-color="#5C101B" stop-opacity="0.1"/>'
+    "</linearGradient>"
+    "</defs>"
+)
+
 divider_svg = "\n".join([
-    open_svg(24),
-    '<line x1="0" y1="12" x2="410" y2="12" stroke="#78350F" stroke-width="1.5"/>',
-    '<circle cx="435" cy="12" r="2.5" fill="#F59E0B" opacity="0.7"/>',
-    '<circle cx="450" cy="12" r="3.5" fill="#FBBF24"/>',
-    '<circle cx="465" cy="12" r="2.5" fill="#F59E0B" opacity="0.7"/>',
-    '<line x1="490" y1="12" x2="900" y2="12" stroke="#78350F" stroke-width="1.5"/>',
+    open_svg(64),
+    arc_defs,
+    # Ambient Reactor Glow
+    '<circle cx="450" cy="32" r="30" fill="url(#arcGlow)"/>',
+
+    # Left & Right Energy Wings (Double Lines + Tech Nodes)
+    '<line x1="20" y1="30" x2="405" y2="30" stroke="url(#wingLeft)" stroke-width="2"/>',
+    '<line x1="80" y1="35" x2="408" y2="35" stroke="#78350F" stroke-width="1"/>',
+    '<polygon points="392,27 406,30 392,33" fill="#FBBF24"/>',
+
+    '<line x1="495" y1="30" x2="880" y2="30" stroke="url(#wingRight)" stroke-width="2"/>',
+    '<line x1="492" y1="35" x2="820" y2="35" stroke="#78350F" stroke-width="1"/>',
+    '<polygon points="508,27 494,30 508,33" fill="#FBBF24"/>',
+
+    # Arc Reactor Outer Housing Ring
+    '<circle cx="450" cy="32" r="24" fill="#1A0306" stroke="#D97706" stroke-width="2"/>',
+    '<circle cx="450" cy="32" r="20" fill="none" stroke="#FBBF24" stroke-width="1.5" stroke-dasharray="6,3"/>',
+
+    # 10 Segmented Copper/Gold Coils around the Ring
+    '<circle cx="450" cy="32" r="16.5" fill="none" stroke="#F59E0B" stroke-width="3" stroke-dasharray="4.2,6.1"/>',
+
+    # Triangular Core Frame (Mark VI / Mark LXXXV Style)
+    '<polygon points="450,45 437,23 463,23" fill="#2B060C" stroke="#FCD34D" stroke-width="1.8" stroke-linejoin="round"/>',
+
+    # Inner Glowing Triangular Core
+    '<polygon points="450,40 441,25 459,25" fill="#FBBF24"/>',
+    '<circle cx="450" cy="30" r="3.5" fill="#FFFBEB"/>',
     "</svg>",
 ])
+
 
 files = {
     "assets/hero.svg": hero_svg,
