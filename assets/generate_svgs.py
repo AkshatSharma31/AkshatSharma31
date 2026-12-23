@@ -29,37 +29,56 @@ defs = (
 )
 
 # 1. hero.svg
-x = np.linspace(-4, 4, 400)
-y = 0.85 * np.exp(-(x**2) / (2 * 0.28**2)) + 0.14 * np.exp(-(x**2) / (2 * 2.2**2))
-px = 540 + (x + 4) / 8 * 320
-py = 190 - (y / 1.05) * 145
-pts = " ".join(f"{xi:.1f},{yi:.1f}" for xi, yi in zip(px, py))
-area_pts = f"540.0,190.0 {pts} 860.0,190.0"
+hero_defs = (
+    "<defs>"
+    '<linearGradient id="glassRedBg" x1="0%" y1="0%" x2="100%" y2="100%">'
+    '<stop offset="0%" stop-color="#36080F"/>'
+    '<stop offset="50%" stop-color="#220408"/>'
+    '<stop offset="100%" stop-color="#140204"/>'
+    "</linearGradient>"
+    '<linearGradient id="topGloss" x1="0%" y1="0%" x2="0%" y2="100%">'
+    '<stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.12"/>'
+    '<stop offset="35%" stop-color="#FFFFFF" stop-opacity="0.02"/>'
+    '<stop offset="100%" stop-color="#000000" stop-opacity="0.30"/>'
+    "</linearGradient>"
+    '<marker id="goldArrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">'
+    '<path d="M 0 1 L 10 5 L 0 9 z" fill="#FBBF24"/>'
+    "</marker>"
+    "</defs>"
+)
 
 hero_svg = "\n".join([
-    open_svg(230),
-    defs,
-    '<rect width="900" height="230" rx="14" fill="url(#glassRedBg)" stroke="#D97706" stroke-width="1.5"/>',
-    '<rect width="900" height="230" rx="14" fill="url(#topGloss)"/>',
-    '<g stroke="#5C101B" stroke-width="1">',
-    '<line x1="540" y1="70" x2="860" y2="70"/>',
-    '<line x1="540" y1="110" x2="860" y2="110"/>',
-    '<line x1="540" y1="150" x2="860" y2="150"/>',
-    '<line x1="540" y1="190" x2="860" y2="190"/>',
-    '<line x1="700" y1="40" x2="700" y2="190" stroke-dasharray="4,4"/>',
-    "</g>",
-    f'<polygon points="{area_pts}" fill="url(#goldCurveFill)"/>',
-    f'<polyline points="{pts}" fill="none" stroke="#FBBF24" stroke-width="2.5"/>',
-    '<text x="708" y="55" fill="#FCD34D" font-family="monospace" font-size="11" font-weight="bold">CORE (xi &gt;= 1)</text>',
-    '<text x="775" y="162" fill="#D97706" font-family="monospace" font-size="10">DIFFUSE HALO</text>',
-    '<text x="545" y="208" fill="#B45309" font-family="monospace" font-size="10">p*(x) - CORE-HALO COMPLEXITY MAXIMIZER</text>',
-    '<text x="40" y="48" fill="#FBBF24" font-family="monospace" font-size="12.5" letter-spacing="1.5">&#9679; IISER KOLKATA // STATISTICAL &amp; MOLECULAR COMPLEXITY</text>',
-    '<text x="40" y="96" fill="#FCD34D" font-family="sans-serif" font-weight="700" font-size="38">Akshat Sharma</text>',
-    '<text x="40" y="130" fill="#F59E0B" font-family="sans-serif" font-size="15.5">BS-MS Researcher &#183; Chemical &amp; Computational Sciences</text>',
-    '<rect x="40" y="155" width="465" height="36" rx="6" fill="#1A0306" fill-opacity="0.75" stroke="#D97706"/>',
-    '<text x="54" y="178" fill="#FDE68A" font-family="monospace" font-size="12">"Information organizes matter. I build the math that explains why."</text>',
+    open_svg(320),
+    hero_defs,
+    '<rect width="900" height="320" rx="16" fill="url(#glassRedBg)" stroke="#D97706" stroke-width="1.5"/>',
+    '<rect width="900" height="320" rx="16" fill="url(#topGloss)"/>',
+    '<line x1="515" y1="32" x2="515" y2="288" stroke="#5C101B" stroke-width="1" stroke-dasharray="4,4"/>',
+    '<text x="40" y="54" fill="#FBBF24" font-family="monospace" font-size="13" font-weight="bold" letter-spacing="1.5">&#9679; IISER KOLKATA // CHEMICAL &amp; COMPUTATIONAL SCIENCES</text>',
+    '<text x="40" y="114" fill="#FCD34D" font-family="sans-serif" font-weight="800" font-size="46">Akshat Sharma</text>',
+    '<text x="40" y="152" fill="#FBBF24" font-family="monospace" font-size="16" font-weight="bold">Closed-Loop Chemist</text>',
+    '<text x="40" y="182" fill="#FDE68A" font-family="sans-serif" font-size="15.5">Bridging experimental synthesis and computation in one workflow.</text>',
+    '<rect x="40" y="210" width="445" height="68" rx="8" fill="#1A0306" fill-opacity="0.80" stroke="#D97706" stroke-width="1"/>',
+    '<text x="58" y="238" fill="#FCD34D" font-family="monospace" font-size="12.5" font-weight="bold">DESIGN  &#8594;  SYNTHESIZE  &#8594;  AUTOMATE &amp; VALIDATE</text>',
+    '<text x="58" y="260" fill="#F59E0B" font-family="sans-serif" font-size="12.5">Theory, simulation, wet-lab chemistry &amp; closed-loop execution.</text>',
+    '<text x="708" y="46" fill="#D97706" font-family="monospace" font-size="11.5" font-weight="bold" text-anchor="middle" letter-spacing="1">CLOSED-LOOP RESEARCH CYCLE</text>',
+    '<path d="M 785 88 Q 845 125 825 188" fill="none" stroke="#FBBF24" stroke-width="2" marker-end="url(#goldArrow)"/>',
+    '<path d="M 755 238 Q 708 268 655 238" fill="none" stroke="#FBBF24" stroke-width="2" marker-end="url(#goldArrow)"/>',
+    '<path d="M 590 188 Q 570 125 630 88" fill="none" stroke="#FBBF24" stroke-width="2" marker-end="url(#goldArrow)"/>',
+    '<circle cx="708" cy="168" r="52" fill="none" stroke="#78350F" stroke-width="1" stroke-dasharray="3,3"/>',
+    '<text x="708" y="165" fill="#F59E0B" font-family="monospace" font-size="10" font-weight="bold" text-anchor="middle">ITERATIVE</text>',
+    '<text x="708" y="178" fill="#F59E0B" font-family="monospace" font-size="10" font-weight="bold" text-anchor="middle">FEEDBACK</text>',
+    '<rect x="628" y="64" width="160" height="44" rx="8" fill="#2B060C" stroke="#FBBF24" stroke-width="1.5"/>',
+    '<text x="708" y="84" fill="#FCD34D" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">COMPUTATION</text>',
+    '<text x="708" y="99" fill="#F59E0B" font-family="sans-serif" font-size="10" text-anchor="middle">Theory &#183; DFT &#183; MD &#183; ML</text>',
+    '<rect x="742" y="192" width="136" height="46" rx="8" fill="#2B060C" stroke="#FBBF24" stroke-width="1.5"/>',
+    '<text x="810" y="212" fill="#FCD34D" font-family="monospace" font-size="11.5" font-weight="bold" text-anchor="middle">EXPERIMENTAL</text>',
+    '<text x="810" y="227" fill="#F59E0B" font-family="sans-serif" font-size="10" text-anchor="middle">Synthesis &amp; Materials</text>',
+    '<rect x="536" y="192" width="144" height="46" rx="8" fill="#2B060C" stroke="#FBBF24" stroke-width="1.5"/>',
+    '<text x="608" y="211" fill="#FCD34D" font-family="monospace" font-size="11" font-weight="bold" text-anchor="middle">ROBOTIC EXECUTION</text>',
+    '<text x="608" y="226" fill="#F59E0B" font-family="sans-serif" font-size="10" text-anchor="middle">&amp; Characterization</text>',
     "</svg>",
 ])
+
 
 # 2. status.svg
 status_svg = "\n".join([
