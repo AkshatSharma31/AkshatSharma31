@@ -50,18 +50,12 @@ pub_svg = "\n".join([
 
     # Entry 3
     '<rect x="30" y="188" width="95" height="22" rx="4" fill="#3B0910" stroke="#F59E0B" stroke-width="1"/>',
-    '<text x="77" y="203" fill="#FDE68A" font-family="monospace" font-size="10.5" font-weight="bold" text-anchor="middle">ACTIVE MD</text>',
-    '<text x="140" y="203" fill="#FCD34D" font-family="sans-serif" font-weight="700" font-size="13.5">Molecular Dynamics &amp; Information-Theoretic Investigation of Manning Condensation on DNA</text>',
-    '<text x="140" y="222" fill="#F59E0B" font-family="sans-serif" font-size="12">Explicit SPC/E GROMACS (NaCl / MgCl2) &#183; Vectorized MDAnalysis Curvilinear Cylindrical Profiles</text>',
+    '<text x="77" y="203" fill="#FDE68A" font-family="monospace" font-size="10.5" font-weight="bold" text-anchor="middle">UNDER PREP</text>',
+    '<text x="140" y="203" fill="#FCD34D" font-family="sans-serif" font-weight="700" font-size="13.5">demonstrate that the classical Manning condensation limit (ξ = 1),traditionally derived via equilibrium energy minimization emerges exactly from the information-theoretic complexity.</text>',
+    '<text x="140" y="222" fill="#F59E0B" font-family="sans-serif" font-size="12">Analysed the global variance maximum in the single-counterion (M = 1) regime.</text>',
 
     '<line x1="30" y1="238" x2="870" y2="238" stroke="#5C101B" stroke-width="1" stroke-dasharray="3,3"/>',
 
-    # Entry 4
-    '<rect x="30" y="252" width="95" height="22" rx="4" fill="#3B0910" stroke="#F59E0B" stroke-width="1"/>',
-    '<text x="77" y="267" fill="#FDE68A" font-family="monospace" font-size="10.5" font-weight="bold" text-anchor="middle">SYNTHESIS</text>',
-    '<text x="140" y="267" fill="#FCD34D" font-family="sans-serif" font-weight="700" font-size="13.5">Polyoxometalate Self-Assembly, NHC Porous Organic Polymers &amp; Photocatalysis</text>',
-    '<text x="140" y="286" fill="#F59E0B" font-family="sans-serif" font-size="12">Mo132 / Mo154 / Mo176 Rings &#183; Air-Sensitive Schlenk Synthesis &#183; SAXS, DLS &amp; Polarimetry</text>',
-    "</svg>",
 ])
 
 # 2. arsenal.svg (4-Column Technical Arsenal Card)
@@ -96,7 +90,6 @@ arsenal_svg = "\n".join([
     # Col 3: Experimental Synthesis
     '<text x="475" y="72" fill="#FBBF24" font-family="monospace" font-size="11.5" font-weight="bold">[03] WET-LAB SYNTHESIS</text>',
     '<text x="475" y="96" fill="#FDE68A" font-family="sans-serif" font-size="12">&#8226; Polyoxometalates</text>',
-    '<text x="475" y="116" fill="#FDE68A" font-family="sans-serif" font-size="12">&#8226; Air-Sensitive Schlenk</text>',
     '<text x="475" y="136" fill="#FDE68A" font-family="sans-serif" font-size="12">&#8226; NHC Ligands &amp; POPs</text>',
     '<text x="475" y="156" fill="#FDE68A" font-family="sans-serif" font-size="12">&#8226; Photocatalysis</text>',
     '<text x="475" y="176" fill="#FDE68A" font-family="sans-serif" font-size="12">&#8226; Phase Transitions</text>',
@@ -105,8 +98,7 @@ arsenal_svg = "\n".join([
 
     # Col 4: Characterization
     '<text x="695" y="72" fill="#FBBF24" font-family="monospace" font-size="11.5" font-weight="bold">[04] CHARACTERIZATION</text>',
-    '<text x="695" y="96" fill="#FDE68A" font-family="sans-serif" font-size="12">&#8226; SAXS &amp; DLS Scattering</text>',
-    '<text x="695" y="116" fill="#FDE68A" font-family="sans-serif" font-size="12">&#8226; Mueller Polarimetry</text>',
+    '<text x="695" y="116" fill="#FDE68A" font-family="sans-serif" font-size="12">&#8226; IR spectroscopy</text>',
     '<text x="695" y="136" fill="#FDE68A" font-family="sans-serif" font-size="12">&#8226; PXRD &amp; SCXRD (Olex2)</text>',
     '<text x="695" y="156" fill="#FDE68A" font-family="sans-serif" font-size="12">&#8226; NMR Spectroscopy</text>',
     '<text x="695" y="176" fill="#FDE68A" font-family="sans-serif" font-size="12">&#8226; UV-Vis &amp; Raman</text>',

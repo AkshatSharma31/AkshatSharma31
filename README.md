@@ -5,6 +5,23 @@
 <br>
 
 <div align="center">
+<<<<<<< HEAD
+  <img src="assets/publications.svg?v=1" alt="Publications & Active Modules" width="100%" />
+</div>
+
+<div align="center">
+  <a href="https://doi.org">
+    <img src="https://shields.io" alt="J. Mol. Model. DOI" />
+  </a>
+  <a href="http://arxiv.org">
+    <img src="https://shields.io" alt="arXiv Preprint" />
+  </a>
+  <a href="https://github.com">
+    <img src="https://shields.io" alt="DNA Manning MD Code" />
+  </a>
+  <a href="https://github.io">
+    <img src="https://shields.io" alt="Research Archive" />
+=======
   <a href="https://akshatsharma31.github.io/">
     <img src="https://img.shields.io/badge/WEBSITE-akshatsharma31.github.io-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=googlechrome" alt="Website" />
   </a>
@@ -22,6 +39,7 @@
   </a>
   <a href="mailto:as23ms078@iiserkol.ac.in">
     <img src="https://img.shields.io/badge/EMAIL-as23ms078%40iiserkol.ac.in-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=gmail" alt="Email" />
+>>>>>>> 2a95eb6 (Update profile links)
   </a>
 </div>
 
