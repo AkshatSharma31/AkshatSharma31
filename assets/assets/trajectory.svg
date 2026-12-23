@@ -1,0 +1,27 @@
+<svg width="900" height="190" viewBox="0 0 900 190" xmlns="http://w3.org">
+  <rect width="900" height="190" rx="10" fill="#0D1117" stroke="#21262D" stroke-width="1.5"/>
+  <text x="30" y="34" fill="#8B949E" font-family="monospace" font-size="12" letter-spacing="1">RESEARCH TRAJECTORY // FROM SYNTHETIC CLUSTERS TO STATISTICAL COMPLEXITY</text>
+  
+  <line x1="110" y1="95" x2="790" y2="95" stroke="#30363D" stroke-width="2.5"/>
+  <line x1="110" y1="95" x2="790" y2="95" stroke="#00FF66" stroke-width="2" stroke-dasharray="6,4"/>
+
+  <circle cx="110" cy="95" r="8" fill="#0D1117" stroke="#38BDF8" stroke-width="3"/>
+  <text x="110" y="72" fill="#38BDF8" font-family="monospace" font-size="11" text-anchor="middle">2023–2025</text>
+  <text x="110" y="125" fill="#F0F6FC" font-family="sans-serif" font-weight="600" font-size="13" text-anchor="middle">POM Self-Assembly</text>
+  <text x="110" y="143" fill="#8B949E" font-family="sans-serif" font-size="11" text-anchor="middle">Mo₁₃₂ / Mo₁₅₄ &amp; SAXS</text>
+
+  <circle cx="335" cy="95" r="8" fill="#0D1117" stroke="#00FF66" stroke-width="3"/>
+  <text x="335" y="72" fill="#00FF66" font-family="monospace" font-size="11" text-anchor="middle">EARLY 2026</text>
+  <text x="335" y="125" fill="#F0F6FC" font-family="sans-serif" font-weight="600" font-size="13" text-anchor="middle">Quantum Assembly (Aρ)</text>
+  <text x="335" y="143" fill="#8B949E" font-family="sans-serif" font-size="11" text-anchor="middle">J. Mol. Model. (QTAIM)</text>
+
+  <circle cx="565" cy="95" r="8" fill="#0D1117" stroke="#00FF66" stroke-width="3"/>
+  <text x="565" y="72" fill="#00FF66" font-family="monospace" font-size="11" text-anchor="middle">MID 2026</text>
+  <text x="565" y="125" fill="#F0F6FC" font-family="sans-serif" font-weight="600" font-size="13" text-anchor="middle">Core–Halo Theorem</text>
+  <text x="565" y="143" fill="#8B949E" font-family="sans-serif" font-size="11" text-anchor="middle">arXiv:2607.17907</text>
+
+  <circle cx="790" cy="95" r="9" fill="#00FF66"/>
+  <text x="790" y="72" fill="#00FF66" font-family="monospace" font-size="11" font-weight="bold" text-anchor="middle">ACTIVE</text>
+  <text x="790" y="125" fill="#F0F6FC" font-family="sans-serif" font-weight="600" font-size="13" text-anchor="middle">Manning Condensation</text>
+  <text x="790" y="143" fill="#8B949E" font-family="sans-serif" font-size="11" text-anchor="middle">DNA MD &amp; Variational ξ=1</text>
+</svg>
