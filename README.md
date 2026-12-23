@@ -53,13 +53,16 @@
   <a href="https://arxiv.org/abs/2607.17907">
     <img src="https://img.shields.io/badge/02_PREPRINT-arXiv:2607.17907-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=arxiv" alt="arXiv Preprint" />
   </a>
-  <a href="https://github.com/AkshatSharma31?tab=repositories">
-    <img src="https://img.shields.io/badge/03_CODE-Active_Repositories-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=github" alt="GitHub Repositories" />
+  <a href="https://github.com/AkshatSharma31/Quantum-Assembly-Index">
+    <img src="https://img.shields.io/badge/03_CODE-Quantum_Assembly_Index-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=github" alt="GitHub Repositories" />
   </a>
   <a href="https://akshatsharma31.github.io/publications/">
     <img src="https://img.shields.io/badge/04_ARCHIVE-Full_Research_List-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=googlechrome" alt="Full Publications" />
   </a>
 </div>
+
+&nbsp;
+
 <br>
 
 <div align="center">
