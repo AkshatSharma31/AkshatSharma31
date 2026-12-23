@@ -110,9 +110,10 @@ status_svg = "\n".join([
     # Column 3
     '<text x="668" y="70" fill="#D97706" font-family="monospace" font-size="11">CURRENT DIRECTIVE</text>',
     '<text x="668" y="90" fill="#FCD34D" font-family="sans-serif" font-weight="600" font-size="13.5">Open to Research Collaborations</text>',
-    '<text x="668" y="110" fill="#FDE68A" font-family="sans-serif" font-size="11.5">&#8226; Summer 2027 Exchange (Closed-Loop/Complex Sys.)</text>',
-    '<text x="668" y="128" fill="#FDE68A" font-family="sans-serif" font-size="11.5">&#8226; Fall 2028 PhD Track (Closed-Loop/Complex Sys.)</text>',
-    '<text x="668" y="152" fill="#F59E0B" font-family="monospace" font-size="11">as23ms078@iiserkol.ac.in</text>',
+    '<text x="668" y="110" fill="#FDE68A" font-family="sans-serif" font-size="11.5">&#8226; Summer 2027 Exchange</text>',
+    '<text x="668" y="128" fill="#FDE68A" font-family="sans-serif" font-size="11.5">&#8226; Master Thesis 2027-2028</text>',
+    '<text x="668" y="146" fill="#FDE68A" font-family="sans-serif" font-size="11.5">&#8226; Fall 2028 PhD Track</text>',
+    '<text x="668" y="164" fill="#F59E0B" font-family="monospace" font-size="11">as23ms078@iiserkol.ac.in</text>',
     "</svg>",
 ])
 
