@@ -8,7 +8,7 @@
   <a href="https://akshatsharma31.github.io/">
     <img src="https://img.shields.io/badge/WEBSITE-akshatsharma31.github.io-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=googlechrome" alt="Website" />
   </a>
-  <a href="https://https://google.com/citations?user=D2c7uYUAAAAJ&hl=en">
+  <a href="https://https://scholar.google.com/citations?user=D2c7uYUAAAAJ&hl=en">
     <img src="https://img.shields.io/badge/GOOGLE_SCHOLAR-Publications-210408?style=for-the-badge&logoColor=FBBF24&labelColor=140204&logo=googlescholar" alt="Google Scholar" />
   </a>
   <a href="https://orcid.org/0009-0000-8474-5816">
